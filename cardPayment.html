@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopease | Card Payment</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="payment">
+    <header class="sub-header">
+        <a href="checkout.html" class="back-link">
+            <span>&larr;</span>
+        </a>
+        <h1>Card Payment</h1>
+    </header>
+
+    <main class="page-wrap narrow-wrap">
+        <section class="card-panel">
+            <h2>Credit / Debit Card</h2>
+            <form id="paymentForm" class="form-stack">
+                <div class="field">
+                    <label for="cardName">Name on Card</label>
+                    <input type="text" id="cardName" placeholder="Enter card holder name" />
+                </div>
+
+                <div class="field">
+                    <label for="cardNumber">Card Number</label>
+                    <input type="text" id="cardNumber" placeholder="0000 0000 0000 0000" maxlength="19" />
+                </div>
+
+                <div class="form-grid two-col">
+                    <div class="field">
+                        <label for="expiry">Expiry</label>
+                        <input type="text" id="expiry" placeholder="MM/YY" maxlength="5" />
+                    </div>
+
+                    <div class="field">
+                        <label for="cvv">CVV</label>
+                        <input type="password" id="cvv" placeholder="CVV" maxlength="3" />
+                    </div>
+                </div>
+
+                <button class="btn btn-primary btn-full" id="payNowBtn" type="button">Pay Now</button>
+            </form>
+        </section>
+    </main>
+
+    <div class="toast" id="toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopease | Admin Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="admin">
+    <div class="admin-layout">
+        <aside class="admin-sidebar" id="adminSidebar">
+            <div>
+                <div class="sidebar-brand">
+                    <img src="images/logo.png" alt="Shopease Logo" class="sidebar-logo" />
+                    <span>Shopease</span>
+                </div>
+
+                <a href="admin.html" class="sidebar-link active">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="index.html" class="sidebar-link">
+                    <i class="fa-solid fa-store"></i>
+                    <span>View Shop</span>
+                </a>
+            </div>
+
+            <button class="sidebar-link logout-link" id="adminLogoutBtn" type="button">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Logout</span>
+            </button>
+        </aside>
+
+        <main class="admin-main">
+            <header class="admin-topbar">
+                <button class="menu-toggle" id="sidebarToggle" type="button">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <div>
+                    <h1>Admin Dashboard</h1>
+                    <p>Manage products and keep your shop updated.</p>
+                </div>
+            </header>
+
+            <section class="admin-grid">
+                <div class="card-panel">
+                    <h2>Product Form</h2>
+                    <form id="adminProductForm" class="form-stack">
+                        <div class="field">
+                            <label for="productName">Product Name</label>
+                            <input type="text" id="productName" placeholder="Enter product name" />
+                        </div>
+
+                        <div class="form-grid two-col">
+                            <div class="field">
+                                <label for="productPrice">Price</label>
+                                <input type="number" id="productPrice" placeholder="Enter price" />
+                            </div>
+
+                            <div class="field">
+                                <label for="productStock">Stock</label>
+                                <input type="number" id="productStock" placeholder="Enter stock" />
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="productCategory">Category</label>
+                            <select id="productCategory">
+                                <option value="">Select category</option>
+                                <option value="Clothing">Clothing</option>
+                                <option value="Electronics">Electronics</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="productDescription">Description</label>
+                            <textarea id="productDescription" rows="4" placeholder="Enter product description"></textarea>
+                        </div>
+
+                        <div class="field">
+                            <label for="productImage">Product Image</label>
+                            <input type="file" id="productImage" accept="image/*" />
+                        </div>
+
+                        <div class="button-row">
+                            <button class="btn btn-success" id="addProductBtn" type="button">Add</button>
+                            <button class="btn btn-primary" id="updateProductBtn" type="button">Update</button>
+                            <button class="btn btn-secondary" id="clearProductBtn" type="button">Clear</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="date-card">
+                    <h3>Today</h3>
+                    <div class="date-circle" id="dayNumber">0</div>
+                    <p id="monthName">Month</p>
+                    <p id="yearText">2026</p>
+                    <p id="timeText">00:00:00</p>
+                </div>
+            </section>
+
+            <section class="card-panel">
+                <div class="section-head">
+                    <div>
+                        <h2>Product List</h2>
+                        <p>Click edit to load the product into the form.</p>
+                    </div>
+                </div>
+
+                <div class="table-wrap">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Price</th>
+                                <th>Stock</th>
+                                <th>Category</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="productTableBody"></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="toast" id="toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>

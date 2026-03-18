@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopease | Product Details</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="product">
+    <header class="sub-header">
+        <a href="index.html" class="back-link">
+            <i class="fa-solid fa-arrow-left"></i>
+        </a>
+        <h1>Product Details</h1>
+    </header>
+
+    <main class="page-wrap">
+        <section class="product-detail-card">
+            <div class="product-detail-image-wrap">
+                <img id="detailImage" src="logo.png" alt="Product image" class="product-detail-image" />
+            </div>
+
+            <div class="product-detail-info">
+                <span class="product-tag" id="detailCategory">Category</span>
+                <h2 id="detailName">Product Name</h2>
+                <p class="product-price large" id="detailPrice">₱0</p>
+                <p class="product-description" id="detailDescription">
+                    Product description goes here.
+                </p>
+
+                <div class="product-detail-actions">
+                    <button class="btn btn-primary" id="addToCartBtn" type="button">Add to Cart</button>
+                    <a href="cart.html" class="btn btn-secondary">Go to Cart</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="toast" id="toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>

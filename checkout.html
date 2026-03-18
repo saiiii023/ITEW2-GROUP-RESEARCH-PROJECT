@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopease | Checkout</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="checkout">
+    <header class="sub-header">
+        <a href="cart.html" class="back-link">
+            <span>&larr;</span>
+        </a>
+        <h1>Checkout</h1>
+    </header>
+
+    <main class="page-wrap">
+        <section class="checkout-layout">
+            <div class="checkout-main">
+                <div class="card-panel">
+                    <h3>Delivery Details</h3>
+                    <form id="checkoutForm" class="form-stack">
+                        <div class="field">
+                            <label for="userName">Full Name</label>
+                            <input type="text" id="userName" placeholder="Enter full name" />
+                        </div>
+
+                        <div class="field">
+                            <label for="userAddress">Complete Address</label>
+                            <input type="text" id="userAddress" placeholder="Enter complete address" />
+                        </div>
+
+                        <div class="field">
+                            <label for="userPhone">Phone Number</label>
+                            <input type="text" id="userPhone" placeholder="Enter phone number" />
+                        </div>
+
+                        <div class="field">
+                            <label for="paymentMethod">Payment Method</label>
+                            <select id="paymentMethod">
+                                <option value="">Select payment method</option>
+                                <option value="cod">Cash on Delivery</option>
+                                <option value="card">Credit / Debit Card</option>
+                            </select>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <aside class="summary-card sticky-card">
+                <h3>Order Summary</h3>
+                <div id="summaryItems"></div>
+                <div class="summary-divider"></div>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subTotal">₱0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span id="shippingFee">₱36</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Total Payment</span>
+                    <span id="finalTotal">₱0</span>
+                </div>
+                <button class="btn btn-primary btn-full" id="placeOrderBtn" type="button">Place Order</button>
+            </aside>
+        </section>
+    </main>
+
+    <div class="toast" id="toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>
